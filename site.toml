@@ -1,6 +1,6 @@
 [site]
 repo = "mathesis-papers/10.5281-zenodo.23971278"
-base_url = "https://papers.trureturing.org/10.5281-zenodo.23971278/"
+base_url = "https://papers.trureturing.org/10.5281-zenodo.23971278-parity-and-product-extensions-of-bala-s-divisibilities-2026-oeis-a295462/"
 post_build = ["bash", "-c", '''if [ -f docs/layer-mathesis/mathesis ]; then exec bash docs/layer-mathesis/mathesis site; else printf '%s\n' 'Mathesis post-build skipped: layer launcher is absent from repository being built'; fi''']
 languages = ["zh", "en"]
 [site.title]
